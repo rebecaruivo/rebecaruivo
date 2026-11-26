@@ -1,23 +1,27 @@
-### Oi, eu sou a Rebeca 👋
+### Rebeca Ruivo Reis
 
-Uso IA para construir soluções de ponta a ponta: produtos, agentes, automações e análises. Vou da ideia ao deploy em poucos dias e documento cada decisão, inclusive o que deu errado.
+Construo sistemas com IA de ponta a ponta, do dado à interface: busca semântica e recomendação, agentes com ferramentas, avaliação de LLMs e automações. Trabalho com Python, TypeScript e SQL.
 
-## Projetos em destaque
+#### Projetos
 
-| Projeto | O que é | O que mostra |
-|---|---|---|
-| **[Karta](https://github.com/rebecaruivo/karta)** · [abrir o app](https://karta-nine-beta.vercel.app/) | App de flashcards de idiomas com cartas geradas por IA: áudio, repetição espaçada e exportação para o Anki | Prompt engineering, saída estruturada com validação, pipeline em etapas com revisão humana, API serverless, testes automáticos |
-| **[Oráculo do CAEX](https://github.com/rebecaruivo/caex-llm-wiki)** · [abrir o chat](https://caex-llm-wiki.vercel.app/) | Wiki compilada por LLM, com chat que cita fontes e ingestão automática: formulário → GitHub Actions → Gemini → PR revisado por uma pessoa | Orquestração de agentes, evals (35 de 36 no melhor resultado), proteção contra injeção de prompt e dados pessoais, FastAPI + Supabase |
-| **[Sem Surpresa](https://github.com/rebecaruivo/sem-surpresa)** | Case de estratégia feito em 6 dias com IA: 12 entrevistas, análise do Reclame Aqui, cálculos rastreáveis e protótipo navegável | Análise de dados com IA, prompt engineering, revisão cruzada entre modelos |
-| **[Smart Review CX](https://github.com/rebecaruivo/smart-review-cx-automation)** | Automação que classifica avaliações de restaurantes, redige rascunhos de resposta e envia casos sensíveis para revisão humana | Automação com Make, Google Sheets e Gemini, avaliação de prompt com gabarito manual e casos de regressão, dashboard no Looker Studio |
+**[mini-lcm](https://github.com/rebecaruivo/mini-lcm)**: motor de busca e recomendação personalizada sobre 6.000 produtos reais (Amazon Reviews 2023). Embeddings de texto e imagem com CLIP, pgvector com índice HNSW, seis métodos de recomendação comparados por avaliação temporal e um juiz de IA calibrado contra rótulos humanos (kappa ponderado).  
+`Python` `pgvector` `CLIP` `Gemini`
 
-## Ferramentas
+**[Oráculo do CAEX](https://github.com/rebecaruivo/caex-llm-wiki)** · [chat no ar](https://caex-llm-wiki.vercel.app/): base de conhecimento compilada por LLM, com chat que cita a fonte de cada resposta. Novos documentos entram por um pipeline revisado por humano (formulário → GitHub Actions → Gemini → pull request). Passa em 14 de 14 casos de teste.  
+`Python` `FastAPI` `Supabase` `GitHub Actions`
 
-- **IA:** Claude · Claude Code · Gemini · Cursor
-- **Automação:** Make · GitHub Actions
-- **Construção:** Next.js · FastAPI · Vercel · Supabase
-- **Dados:** Google Sheets · Looker Studio
+**[Karta](https://github.com/rebecaruivo/karta)** · [app no ar](https://karta-nine-beta.vercel.app/): flashcards de idiomas gerados por IA, com áudio e exportação para o Anki. Montar um baralho caiu de cerca de 1 hora à mão para 6 segundos. Saída estruturada com validação, modelos reserva e testes automáticos.  
+`Next.js` `Gemini` `JavaScript`
 
-## Contato
+**[SmartReview](https://github.com/rebecaruivo/smart-review-cx-automation)**: automação que classifica avaliações de restaurantes e redige rascunhos de resposta. O prompt é avaliado contra um gabarito manual e casos de regressão.  
+`Make` `Gemini` `Looker Studio`
+
+**[Sem Surpresa](https://github.com/rebecaruivo/sem-surpresa)**: case de produto feito em 6 dias com IA: 12 entrevistas, 107 relatos do Reclame Aqui classificados e um protótipo navegável.
+
+#### Agora
+
+Fase 3 do mini-lcm: usuários simulados com preferências ocultas, para medir se a personalização aprende de fato.
+
+#### Contato
 
 [LinkedIn](https://www.linkedin.com/in/rebeca-ruivo)
