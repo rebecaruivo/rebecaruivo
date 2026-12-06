@@ -4,11 +4,11 @@ Construo sistemas com IA de ponta a ponta, do dado à interface: busca semântic
 
 #### Projetos
 
-**[mini-lcm](https://github.com/rebecaruivo/mini-lcm)**: motor de busca e recomendação personalizada sobre 6.000 produtos reais (Amazon Reviews 2023). Embeddings de texto e imagem com CLIP, pgvector com índice HNSW, seis métodos de recomendação comparados por avaliação temporal e um juiz de IA calibrado contra rótulos humanos (kappa ponderado).  
-`Python` `pgvector` `CLIP` `Gemini`
+**[mini-lcm](https://github.com/rebecaruivo/mini-lcm)**: motor de busca e recomendação personalizada sobre 6.000 produtos reais (Amazon Reviews 2023). Embeddings de texto e imagem, pgvector com índice HNSW, seis métodos de recomendação comparados por avaliação temporal e um juiz de IA calibrado contra rótulos humanos (kappa ponderado).  
+`Python` `pgvector` `EmbeddingGemma2` `Fine-tuning`
 
-**[Oráculo do CAEX](https://github.com/rebecaruivo/caex-llm-wiki)** · [chat no ar](https://caex-llm-wiki.vercel.app/): base de conhecimento compilada por LLM, com chat que cita a fonte de cada resposta. Novos documentos entram por um pipeline revisado por humano (formulário → GitHub Actions → Gemini → pull request). Passa em 14 de 14 casos de teste.  
-`Python` `FastAPI` `Supabase` `GitHub Actions`
+**[Oráculo do CAEX](https://github.com/rebecaruivo/caex-llm-wiki)** · [chat no ar](https://caex-llm-wiki.vercel.app/): cópia anonimizada da LLM que fiz para o meu Centro Acadêmico, chat que cita a fonte de cada resposta. 
+`Python` `FastAPI` `Orquestração de Agentes` `RAG`
 
 **[Karta](https://github.com/rebecaruivo/karta)** · [app no ar](https://karta-nine-beta.vercel.app/): flashcards de idiomas gerados por IA, com áudio e exportação para o Anki. Montar um baralho caiu de cerca de 1 hora à mão para 6 segundos. Saída estruturada com validação, modelos reserva e testes automáticos.  
 `Next.js` `Gemini` `JavaScript`
