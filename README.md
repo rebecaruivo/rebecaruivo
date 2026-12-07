@@ -28,7 +28,7 @@ transação** (baralho completo ≈ R$ 0,07). Faceta de imagem validada em avali
 (70% → 95%).
 `Next.js` `Gemini` `Postgres`
 
-**[Semáforos (RT-DETR + LISA)](link)** · Projeto de extensão acadêmico. Fine-tuning do RT-DETR-L em semáforos, com
+**[Semáforos (RT-DETR + LISA)](https://github.com/rebecaruivo/semaforo-paeg)** · Projeto de extensão acadêmico. Fine-tuning do RT-DETR-L em semáforos, com
 avaliação em sequências de teste separadas e correção do dataset (vazamento entre
 treino e validação). Ponta a ponta 41% → 69% de dia e 26% → 68% à noite; recortes
 ampliados melhoraram os semáforos pequenos à noite (32% → 47%).
