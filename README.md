@@ -13,7 +13,8 @@ dava 0,267 por vazamento de dados; corrigida, 0,063.
 `Python` `pgvector` `Embeddings` `LLM-as-judge`
 
 **[Oráculo do CAEX](https://github.com/rebecaruivo/caex-llm-wiki)** · [chat no ar](https://caex-llm-wiki.vercel.app/)
-· RAG sobre a wiki de um centro acadêmico, com citação de fonte em cada resposta. Busca híbrida
+· RAG sobre a wiki de um centro acadêmico (versão fictícia da Wiki que construi para o CA do meu curso), 
+com citação de fonte em cada resposta. Busca híbrida
 (BM25 + vetores, RRF) que cortou o contexto em ~78%. Um "zelador" com coordenador e cinco
 agentes vigia a wiki sozinho (cron + eventos do banco), com orçamento por ciclo e limites
 impostos no código, e só propõe tarefas para uma pessoa aprovar. Inclui defesa contra injeção
